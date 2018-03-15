@@ -6,3 +6,9 @@
 ![full_wiring](https://github.com/manoukianv/TMC2208Pilot/blob/master/media/full_wiring.png)
 
 You can wire 1 to 5 drivers, just setup the wiring driver in the config.h
+
+# Photos
+
+![Drivers photo](https://github.com/manoukianv/TMC2208Pilot/blob/master/media/photo_drv.JPG)
+
+![photo](https://github.com/manoukianv/TMC2208Pilot/blob/master/media/photo_nodemcu.png)
