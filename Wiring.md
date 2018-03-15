@@ -1,3 +1,8 @@
-The basic TMC2208 wiring is : 
+# The basic TMC2208 wiring is : 
 
 ![basic_wiring](https://github.com/manoukianv/TMC2208Pilot/blob/master/media/basic_wiring.png)
+
+# Full Wiring is : 
+![full_wiring](https://github.com/manoukianv/TMC2208Pilot/blob/master/media/full_wiring.png)
+
+You can wire 1 to 5 drivers, just setup the wiring driver in the config.h
