@@ -1,3 +1,3 @@
 The basic TMC2208 wiring is : 
 
-![basic_wiring](tree/master/media/basic_wiring.png)
+![basic_wiring](https://github.com/manoukianv/TMC2208Pilot/blob/master/media/basic_wiring.png)
