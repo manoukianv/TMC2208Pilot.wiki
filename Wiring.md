@@ -3,7 +3,6 @@
 ![basic_wiring](https://github.com/manoukianv/TMC2208Pilot/blob/master/media/basic_wiring.png)
 
 # Full Wiring is : 
-![full_wiring](https://github.com/manoukianv/TMC2208Pilot/blob/master/media/full_wiring.png)
 
 ![photo](https://github.com/manoukianv/TMC2208Pilot/blob/master/media/Wiring%20Shema.JPG)
 
