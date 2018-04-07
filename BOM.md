@@ -1,7 +1,7 @@
 # What you need
 
 ## Hardware
-* A NoceMCU / ESP-12E (really need a lot of io port)
+* An arduino Nano (may work with others, to be tested:) )
 * 5 resistor 1kOhm (1 by driver you want to configure)
 * some dupont connector
 * a prototype breadboard (not required)
