@@ -5,7 +5,7 @@
 # Full Wiring is : 
 
 ![photo](https://github.com/manoukianv/TMC2208Pilot/blob/master/media/Wiring%20NodeMCU.JPG)
-
+![photo](https://github.com/manoukianv/TMC2208Pilot/blob/master/media/Wiring%20Arduino%20Nano.JPG)
 You can wire 1 to 5 drivers, just setup the wiring driver in the config.h
 
 # Photos
